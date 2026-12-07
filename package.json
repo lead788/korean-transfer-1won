@@ -1,0 +1,53 @@
+{
+  "name": "korean-transfer-1won",
+  "version": "1.0.0",
+  "description": "1원을 보내 계좌 소유를 확인하는 1원 인증 Node.js 라이브러리 | Verify Korean bank account ownership with a 1 won transfer.",
+  "keywords": [
+    "korean",
+    "korea",
+    "1won",
+    "account-ownership",
+    "account-verification",
+    "kyc",
+    "fintech",
+    "1원인증",
+    "계좌인증",
+    "1원송금인증",
+    "계좌소유확인",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/transfer_1won?utm_source=npm&utm_medium=lib&utm_campaign=korean-transfer-1won",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-transfer-1won.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-transfer-1won/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
