@@ -1,6 +1,6 @@
 {
   "name": "korean-transfer-1won",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "1원을 보내 계좌 소유를 확인하는 1원 인증 Node.js 라이브러리 | Verify Korean bank account ownership with a 1 won transfer.",
   "keywords": [
     "korean",
